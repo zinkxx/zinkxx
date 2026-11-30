@@ -33,7 +33,7 @@
   <text class="m" x="178" y="184" text-anchor="middle">F</text>
 <rect class="rise tf" style="animation-delay:500ms" x="200" y="124.5" width="26" height="43.5" rx="4"/>
   <text class="m" x="213" y="184" text-anchor="middle">S</text>
-<rect class="rise tf" style="animation-delay:570ms" x="235" y="101.4" width="26" height="66.6" rx="4"/>
+<rect class="rise tf" style="animation-delay:570ms" x="235" y="102.1" width="26" height="65.9" rx="4"/>
   <text class="m" x="248" y="184" text-anchor="middle">S</text>
 <text class="m" x="25" y="206">Best day: <tspan class="v" style="font-size:11px">343 on Jun 2, 2026</tspan></text>
 </svg>
