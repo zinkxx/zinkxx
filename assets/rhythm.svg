@@ -21,7 +21,7 @@
 <rect class="bg" x="0.5" y="0.5" width="299" height="224" rx="10"/>
 <text class="t" x="25" y="35">Weekly Rhythm</text>
 <text class="m" x="25" y="56">Busiest: <tspan class="v" style="font-size:11px">Tuesday</tspan> · last 12 months</text>
-<rect class="rise tf" style="animation-delay:150ms" x="25" y="109.4" width="26" height="58.6" rx="4"/>
+<rect class="rise tf" style="animation-delay:150ms" x="25" y="110.2" width="26" height="57.8" rx="4"/>
   <text class="m" x="38" y="184" text-anchor="middle">M</text>
 <rect class="rise ac" style="animation-delay:220ms" x="60" y="78.0" width="26" height="90.0" rx="4"/>
   <text class="m" x="73" y="184" text-anchor="middle">T</text>
