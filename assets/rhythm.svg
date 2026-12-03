@@ -21,19 +21,19 @@
 <rect class="bg" x="0.5" y="0.5" width="299" height="224" rx="10"/>
 <text class="t" x="25" y="35">Weekly Rhythm</text>
 <text class="m" x="25" y="56">Busiest: <tspan class="v" style="font-size:11px">Tuesday</tspan> · last 12 months</text>
-<rect class="rise tf" style="animation-delay:150ms" x="25" y="110.2" width="26" height="57.8" rx="4"/>
+<rect class="rise tf" style="animation-delay:150ms" x="25" y="109.1" width="26" height="58.9" rx="4"/>
   <text class="m" x="38" y="184" text-anchor="middle">M</text>
 <rect class="rise ac" style="animation-delay:220ms" x="60" y="78.0" width="26" height="90.0" rx="4"/>
   <text class="m" x="73" y="184" text-anchor="middle">T</text>
-<rect class="rise tf" style="animation-delay:290ms" x="95" y="121.9" width="26" height="46.1" rx="4"/>
+<rect class="rise tf" style="animation-delay:290ms" x="95" y="122.5" width="26" height="45.5" rx="4"/>
   <text class="m" x="108" y="184" text-anchor="middle">W</text>
-<rect class="rise tf" style="animation-delay:360ms" x="130" y="108.7" width="26" height="59.3" rx="4"/>
+<rect class="rise tf" style="animation-delay:360ms" x="130" y="107.5" width="26" height="60.5" rx="4"/>
   <text class="m" x="143" y="184" text-anchor="middle">T</text>
-<rect class="rise tf" style="animation-delay:430ms" x="165" y="100.3" width="26" height="67.7" rx="4"/>
+<rect class="rise tf" style="animation-delay:430ms" x="165" y="99.0" width="26" height="69.0" rx="4"/>
   <text class="m" x="178" y="184" text-anchor="middle">F</text>
-<rect class="rise tf" style="animation-delay:500ms" x="200" y="124.5" width="26" height="43.5" rx="4"/>
+<rect class="rise tf" style="animation-delay:500ms" x="200" y="123.7" width="26" height="44.3" rx="4"/>
   <text class="m" x="213" y="184" text-anchor="middle">S</text>
-<rect class="rise tf" style="animation-delay:570ms" x="235" y="102.1" width="26" height="65.9" rx="4"/>
+<rect class="rise tf" style="animation-delay:570ms" x="235" y="100.8" width="26" height="67.2" rx="4"/>
   <text class="m" x="248" y="184" text-anchor="middle">S</text>
 <text class="m" x="25" y="206">Best day: <tspan class="v" style="font-size:11px">343 on Jun 2, 2026</tspan></text>
 </svg>
