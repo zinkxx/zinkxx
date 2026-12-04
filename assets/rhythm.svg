@@ -27,9 +27,9 @@
   <text class="m" x="73" y="184" text-anchor="middle">T</text>
 <rect class="rise tf" style="animation-delay:290ms" x="95" y="122.5" width="26" height="45.5" rx="4"/>
   <text class="m" x="108" y="184" text-anchor="middle">W</text>
-<rect class="rise tf" style="animation-delay:360ms" x="130" y="107.5" width="26" height="60.5" rx="4"/>
+<rect class="rise tf" style="animation-delay:360ms" x="130" y="107.9" width="26" height="60.1" rx="4"/>
   <text class="m" x="143" y="184" text-anchor="middle">T</text>
-<rect class="rise tf" style="animation-delay:430ms" x="165" y="99.0" width="26" height="69.0" rx="4"/>
+<rect class="rise tf" style="animation-delay:430ms" x="165" y="98.6" width="26" height="69.4" rx="4"/>
   <text class="m" x="178" y="184" text-anchor="middle">F</text>
 <rect class="rise tf" style="animation-delay:500ms" x="200" y="123.7" width="26" height="44.3" rx="4"/>
   <text class="m" x="213" y="184" text-anchor="middle">S</text>
