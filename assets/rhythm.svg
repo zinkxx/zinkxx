@@ -31,9 +31,9 @@
   <text class="m" x="143" y="184" text-anchor="middle">T</text>
 <rect class="rise tf" style="animation-delay:430ms" x="165" y="99.4" width="26" height="68.6" rx="4"/>
   <text class="m" x="178" y="184" text-anchor="middle">F</text>
-<rect class="rise tf" style="animation-delay:500ms" x="200" y="122.8" width="26" height="45.2" rx="4"/>
+<rect class="rise tf" style="animation-delay:500ms" x="200" y="124.1" width="26" height="43.9" rx="4"/>
   <text class="m" x="213" y="184" text-anchor="middle">S</text>
-<rect class="rise tf" style="animation-delay:570ms" x="235" y="100.8" width="26" height="67.2" rx="4"/>
+<rect class="rise tf" style="animation-delay:570ms" x="235" y="99.9" width="26" height="68.1" rx="4"/>
   <text class="m" x="248" y="184" text-anchor="middle">S</text>
 <text class="m" x="25" y="206">Best day: <tspan class="v" style="font-size:11px">343 on Jun 2, 2026</tspan></text>
 </svg>
